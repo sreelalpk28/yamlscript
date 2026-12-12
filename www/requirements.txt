@@ -1,5 +1,5 @@
 babel==2.16.0
-bracex==2.5.post1
+bracex==3.0
 cairosvg==2.7.1
 certifi==2024.12.14
 charset-normalizer==3.4.1
